@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-27T19:00:47+00:00",
+  "checked_at_utc": "2026-11-28T17:35:25+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -256,8 +256,8 @@
     {
       "name": "GEM 24B",
       "url": "https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Bollywood",
@@ -340,8 +340,8 @@
     {
       "name": "GEM Mifa +",
       "url": "https://ca-rt.onetv.app/gemmifaplus/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Nature",
@@ -508,8 +508,8 @@
     {
       "name": "Imam Hussein TV 6 (1080p)",
       "url": "http://live.imamhossaintv.com/live/ih6.m3u8",
-      "status": "OSÄKER",
-      "reason": "Oförutsett svar"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Iran International (1080p)",
@@ -814,8 +814,8 @@
     {
       "name": "Payam Javan TV (720p) [Not 24/7]",
       "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Payame Aramesh TV (720p)",
@@ -832,8 +832,8 @@
     {
       "name": "PBC Tapesh TV (720p)",
       "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Persiana Cinema",

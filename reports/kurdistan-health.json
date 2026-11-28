@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-27T19:00:13+00:00",
+  "checked_at_utc": "2026-11-28T17:34:50+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -22,8 +22,8 @@
     {
       "name": "Al Iraqia Kurdish (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Amozhgary TV",
@@ -58,8 +58,8 @@
     {
       "name": "Channel8 (720p)",
       "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Cira TV (1080p)",
@@ -70,8 +70,8 @@
     {
       "name": "EmanTv (1080p)",
       "url": "https://avr.host247.net/live/emantv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "FarmodaTV (1080p)",
@@ -286,8 +286,8 @@
     {
       "name": "Speda TV",
       "url": "https://s1.ettehadlive.com/live/79/chunklist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Gali Kurdistan TV",
