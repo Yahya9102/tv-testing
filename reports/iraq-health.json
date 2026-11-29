@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-28T17:35:38+00:00",
+  "checked_at_utc": "2026-11-29T17:55:16+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
@@ -52,8 +52,8 @@
     {
       "name": "Al Janoub TV",
       "url": "https://live.alissahost.net/hls/test.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Al Rasheed TV (1080p) [Not 24/7]",
@@ -136,8 +136,8 @@
     {
       "name": "AVA Media (1080p)",
       "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "HTTP 400"
     },
     {
       "name": "Avar TV (1080p)",
@@ -154,20 +154,20 @@
     {
       "name": "Channel8 (720p)",
       "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Dijlah TV (1080p)",
       "url": "https://ghaasiflu.online/Dijlah/index.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "EmanTv (1080p)",
       "url": "https://avr.host247.net/live/emantv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "FarmodaTV (1080p)",
@@ -208,8 +208,8 @@
     {
       "name": "Imam Hussein TV 5 (720p)",
       "url": "http://live.al-zahratv.com/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Oförutsett svar"
     },
     {
       "name": "Imam Hussein TV 6 (1080p)",

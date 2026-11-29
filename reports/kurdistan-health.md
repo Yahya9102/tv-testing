@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-11-28T17:34:50+00:00**
+Körd (UTC): **2026-11-29T17:54:23+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 34 · SPELLISTA_NÅBAR: 1 · SAKNAS: 6 · OSÄKER: 13 · FEL: 5
+**59 adresser** – MEDIA_NÅBAR: 35 · SPELLISTA_NÅBAR: 2 · SAKNAS: 5 · OSÄKER: 13 · FEL: 4
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -10,16 +10,16 @@ Körd (UTC): **2026-11-28T17:34:50+00:00**
 |---|---|---|
 | 4Kurd | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
-| Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia Kurdish (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Afarin TV (720p) [Not 24/7] | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Al Iraqia Kurdish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aryen TV (1080p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Atrak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| AVA Media (1080p) | FEL | HTTP 400 |
+| AVA Media (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Channel8 (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| EmanTv (1080p) | SAKNAS | HTTP 404 |
+| EmanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilke TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Jin TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
