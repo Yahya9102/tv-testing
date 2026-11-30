@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-29T17:55:01+00:00",
+  "checked_at_utc": "2026-11-30T22:39:08+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -82,8 +82,8 @@
     {
       "name": "Ara TV (720p)",
       "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Arax TV",
@@ -196,8 +196,8 @@
     {
       "name": "Didgah TV (576p)",
       "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Ekran Movies",
@@ -286,8 +286,8 @@
     {
       "name": "GEM Drama +",
       "url": "https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Entertainment",
@@ -712,8 +712,8 @@
     {
       "name": "Meta Film TV",
       "url": "https://metafilmhls.wns.live/hls/stream.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Mihan TV (1080p)",
@@ -988,8 +988,8 @@
     {
       "name": "RasoulallahTv (1080p)",
       "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Razavi TV (720p)",
@@ -1096,8 +1096,8 @@
     {
       "name": "T2 TV",
       "url": "https://t2hls.wns.live/hls/stream.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Tabarestan TV (576p)",
@@ -1246,8 +1246,8 @@
     {
       "name": "WiseHumanTv (1080p)",
       "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     }
   ]
 }

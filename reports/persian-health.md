@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-11-29T17:55:01+00:00**
+Körd (UTC): **2026-11-30T22:39:08+00:00**
 
-**208 adresser** – MEDIA_NÅBAR: 138 · SPELLISTA_NÅBAR: 5 · BLOCKERAD: 30 · SAKNAS: 10 · OSÄKER: 18 · FEL: 7
+**208 adresser** – MEDIA_NÅBAR: 140 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 31 · SAKNAS: 10 · OSÄKER: 17 · FEL: 6
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -21,7 +21,7 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | Al-Mahdi TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Alborz TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Amouzesh TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Ara TV (720p) | FEL | Servern returnerade inte M3U8 |
+| Ara TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Arax TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Arko TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Arvan TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -40,7 +40,7 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | Classic TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Datis TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Dena TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Didgah TV (576p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Didgah TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ekran Movies | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Energy (1080p) | FEL | Servern returnerade inte M3U8 |
 | EPlanet TV | OSÄKER | Timeout, DNS eller nätverksfel |
@@ -55,7 +55,7 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | GEM Classic | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Comedy | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Drama | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Drama + | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Drama + | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Entertainment | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Film | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Fit | BLOCKERAD | HTTP 403 (behörighet eller region) |
@@ -126,7 +126,7 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | Manoto | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Marjaeyat TV Persian (240p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | MBC Persia (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Meta Film TV | SAKNAS | HTTP 404 |
+| Meta Film TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Mihan TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Mohabat TV (Iran) (540p) | SPELLISTA_NÅBAR | M3U8 svarar men inga vanliga segment hittades |
 | Mohabat TV (United States) (540p) | SPELLISTA_NÅBAR | M3U8 svarar men inga vanliga segment hittades |
@@ -172,7 +172,7 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | Pooya TV Plus (576p) | FEL | Servern returnerade inte M3U8 |
 | Qazvin TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Quran TV (Iran) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| RasoulallahTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| RasoulallahTv (1080p) | SAKNAS | HTTP 404 |
 | Razavi TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | RJTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Roya TV (Iran) (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -190,7 +190,7 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | SL 2 | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | SNN TV [Not 24/7] | SAKNAS | HTTP 404 |
 | T2 Movies | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| T2 TV | SAKNAS | HTTP 404 |
+| T2 TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tabarestan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tamasha (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tapesh 2 | OSÄKER | Timeout, DNS eller nätverksfel |
@@ -215,6 +215,6 @@ Körd (UTC): **2026-11-29T17:55:01+00:00**
 | iFilm English | SAKNAS | HTTP 404 |
 | Press TV (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Press TV French (1080p) | SAKNAS | HTTP 404 |
-| WiseHumanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| WiseHumanTv (1080p) | SAKNAS | HTTP 404 |
 
 Den här kontrollen körs på GitHubs nätverk, inte på TV:ns nätverk i Sverige.
