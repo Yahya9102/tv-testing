@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-11-30T22:39:08+00:00",
+  "checked_at_utc": "2026-12-02T06:58:04+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -238,8 +238,8 @@
     {
       "name": "FX 1",
       "url": "https://fxtvhls.wns.live/hls/stream.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "FX 2",
@@ -832,8 +832,8 @@
     {
       "name": "PBC Tapesh TV (720p)",
       "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Persiana Cinema",
@@ -1162,14 +1162,14 @@
     {
       "name": "Varzesh TV (1082p)",
       "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 451"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Velayat TV (720p)",
       "url": "https://ncdn.telewebion.ir/velayat/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Velayat TV Network (480p)",

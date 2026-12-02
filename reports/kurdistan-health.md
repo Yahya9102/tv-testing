@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-11-30T22:38:31+00:00**
+Körd (UTC): **2026-12-02T06:57:31+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 32 · SPELLISTA_NÅBAR: 1 · SAKNAS: 7 · OSÄKER: 14 · FEL: 5
+**59 adresser** – MEDIA_NÅBAR: 33 · SAKNAS: 7 · OSÄKER: 14 · FEL: 5
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -62,7 +62,7 @@ Körd (UTC): **2026-11-30T22:38:31+00:00**
 | Zarok TV (alternativ) | SAKNAS | HTTP 404 |
 | AVA Family | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Welat TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Khak TV | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Khak TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Nubar TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Net TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Newline HD TV | OSÄKER | Timeout, DNS eller nätverksfel |
