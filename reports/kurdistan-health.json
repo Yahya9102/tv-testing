@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T06:57:31+00:00",
+  "checked_at_utc": "2026-12-03T11:39:30+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -46,14 +46,14 @@
     {
       "name": "AVA Media (1080p)",
       "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
-      "status": "FEL",
-      "reason": "HTTP 400"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Avar TV (1080p)",
       "url": "https://avr.host247.net/live/AvarTv/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Channel8 (720p)",
@@ -76,8 +76,8 @@
     {
       "name": "FarmodaTV (1080p)",
       "url": "https://avr.host247.net/live/FarmodaTV/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Ilke TV (1080p)",
@@ -208,8 +208,8 @@
     {
       "name": "Zoom News (720p)",
       "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
-      "status": "FEL",
-      "reason": "HTTP 523"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Zagros TV (Iraq) (1080p)",

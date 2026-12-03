@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-02T06:57:31+00:00**
+Körd (UTC): **2026-12-03T11:39:30+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 33 · SAKNAS: 7 · OSÄKER: 14 · FEL: 5
+**59 adresser** – MEDIA_NÅBAR: 36 · SAKNAS: 6 · OSÄKER: 14 · FEL: 3
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -15,12 +15,12 @@ Körd (UTC): **2026-12-02T06:57:31+00:00**
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aryen TV (1080p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Atrak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| AVA Media (1080p) | FEL | HTTP 400 |
-| Avar TV (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
+| AVA Media (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EmanTv (1080p) | SAKNAS | HTTP 404 |
-| FarmodaTV (1080p) | SAKNAS | HTTP 404 |
+| FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilke TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Jin TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Komala TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -42,7 +42,7 @@ Körd (UTC): **2026-12-02T06:57:31+00:00**
 | Waar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | West Azerbaijan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zarok TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Zoom News (720p) | FEL | HTTP 523 |
+| Zoom News (720p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Zagros TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdmax Sorani | OSÄKER | Timeout, DNS eller nätverksfel |
 | Kurdmax (alternativ) | OSÄKER | Timeout, DNS eller nätverksfel |

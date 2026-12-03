@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-02T06:58:04+00:00",
+  "checked_at_utc": "2026-12-03T11:39:58+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -196,8 +196,8 @@
     {
       "name": "Didgah TV (576p)",
       "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Ekran Movies",
@@ -346,8 +346,8 @@
     {
       "name": "GEM Nature",
       "url": "https://ca-rt.onetv.app/gemnature/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Onyx",
@@ -832,8 +832,8 @@
     {
       "name": "PBC Tapesh TV (720p)",
       "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Persiana Cinema",
@@ -1198,8 +1198,8 @@
     {
       "name": "YourTime TV",
       "url": "https://hls.yourtime.live/hls/stream.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "Zagros TV (Iran) (576p)",
