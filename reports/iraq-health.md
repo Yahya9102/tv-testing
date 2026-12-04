@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-03T11:40:11+00:00**
+Körd (UTC): **2026-12-04T18:01:03+00:00**
 
-**69 adresser** – MEDIA_NÅBAR: 50 · BLOCKERAD: 2 · SAKNAS: 10 · OSÄKER: 6 · FEL: 1
+**69 adresser** – MEDIA_NÅBAR: 49 · BLOCKERAD: 2 · SAKNAS: 10 · OSÄKER: 6 · FEL: 2
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -30,7 +30,7 @@ Körd (UTC): **2026-12-03T11:40:11+00:00**
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Anwar TV2 (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | AVA Family | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| AVA Media (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| AVA Media (1080p) | FEL | HTTP 400 |
 | Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | BeitolAbbas TV Channel (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |

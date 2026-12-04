@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-03T11:39:58+00:00**
+Körd (UTC): **2026-12-04T18:00:50+00:00**
 
-**208 adresser** – MEDIA_NÅBAR: 138 · SPELLISTA_NÅBAR: 3 · BLOCKERAD: 30 · SAKNAS: 12 · OSÄKER: 18 · FEL: 7
+**208 adresser** – MEDIA_NÅBAR: 140 · SPELLISTA_NÅBAR: 3 · BLOCKERAD: 31 · SAKNAS: 9 · OSÄKER: 18 · FEL: 7
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -40,7 +40,7 @@ Körd (UTC): **2026-12-03T11:39:58+00:00**
 | Classic TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Datis TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Dena TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Didgah TV (576p) | SAKNAS | HTTP 404 |
+| Didgah TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ekran Movies | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Energy (1080p) | FEL | Servern returnerade inte M3U8 |
 | EPlanet TV | OSÄKER | Timeout, DNS eller nätverksfel |
@@ -65,7 +65,7 @@ Körd (UTC): **2026-12-03T11:39:58+00:00**
 | GEM Life | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Mifa | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Mifa + | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Nature | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Nature | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Onyx | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Pixel | OSÄKER | Timeout, DNS eller nätverksfel |
 | GEM River | BLOCKERAD | HTTP 403 (behörighet eller region) |
@@ -143,7 +143,7 @@ Körd (UTC): **2026-12-03T11:39:58+00:00**
 | OXIR TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Palestinetv (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Pars TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Payam Javan TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Payam Javan TV (720p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Payame Aramesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Payvand TV (Iran) (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | PBC Tapesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -172,7 +172,7 @@ Körd (UTC): **2026-12-03T11:39:58+00:00**
 | Pooya TV Plus (576p) | FEL | Servern returnerade inte M3U8 |
 | Qazvin TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Quran TV (Iran) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| RasoulallahTv (1080p) | SAKNAS | HTTP 404 |
+| RasoulallahTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Razavi TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | RJTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Roya TV (Iran) (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -215,6 +215,6 @@ Körd (UTC): **2026-12-03T11:39:58+00:00**
 | iFilm English | SAKNAS | HTTP 404 |
 | Press TV (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Press TV French (1080p) | SAKNAS | HTTP 404 |
-| WiseHumanTv (1080p) | SAKNAS | HTTP 404 |
+| WiseHumanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 
 Den här kontrollen körs på GitHubs nätverk, inte på TV:ns nätverk i Sverige.
