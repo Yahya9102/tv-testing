@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-04T18:00:21+00:00**
+Körd (UTC): **2026-12-05T18:02:00+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 35 · SAKNAS: 5 · OSÄKER: 15 · FEL: 4
+**59 adresser** – MEDIA_NÅBAR: 33 · SPELLISTA_NÅBAR: 1 · SAKNAS: 6 · OSÄKER: 15 · FEL: 4
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -10,13 +10,13 @@ Körd (UTC): **2026-12-04T18:00:21+00:00**
 |---|---|---|
 | 4Kurd | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
-| Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Afarin TV (720p) [Not 24/7] | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Kurdish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aryen TV (1080p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Atrak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | AVA Media (1080p) | FEL | HTTP 400 |
-| Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Avar TV (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EmanTv (1080p) | SAKNAS | HTTP 404 |
@@ -55,7 +55,7 @@ Körd (UTC): **2026-12-04T18:00:21+00:00**
 | Kurdsat News (reservkälla) | FEL | HTTP 503 |
 | Kurdistan 24 (reservkälla) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Rudaw (reservkälla) | FEL | Servern returnerade inte M3U8 |
-| Speda TV | OSÄKER | Timeout, DNS eller nätverksfel |
+| Speda TV | SAKNAS | HTTP 404 |
 | Gali Kurdistan TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kirkuk Satellite TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zarok TV (Sorani) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-04T18:00:21+00:00",
+  "checked_at_utc": "2026-12-05T18:02:00+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -16,8 +16,8 @@
     {
       "name": "Afarin TV (720p) [Not 24/7]",
       "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Al Iraqia Kurdish (720p)",
@@ -52,8 +52,8 @@
     {
       "name": "Avar TV (1080p)",
       "url": "https://avr.host247.net/live/AvarTv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Channel8 (720p)",
@@ -286,8 +286,8 @@
     {
       "name": "Speda TV",
       "url": "https://s1.ettehadlive.com/live/79/chunklist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Gali Kurdistan TV",
