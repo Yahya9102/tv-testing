@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-05T18:02:41+00:00**
+Körd (UTC): **2026-12-06T17:55:19+00:00**
 
-**209 adresser** – MEDIA_NÅBAR: 140 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 25 · SAKNAS: 9 · OSÄKER: 24 · FEL: 7
+**209 adresser** – MEDIA_NÅBAR: 141 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 23 · SAKNAS: 9 · OSÄKER: 25 · FEL: 7
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -50,27 +50,27 @@ Körd (UTC): **2026-12-05T18:02:41+00:00**
 | FX 1 | OSÄKER | Timeout, DNS eller nätverksfel |
 | FX 2 | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ganj e Hozour TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| GEM 24B | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM 24B | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Bollywood | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Classic | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Comedy | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Drama | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Drama + | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Entertainment | BLOCKERAD | HTTP 403 (behörighet eller region) |
+| GEM Drama | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Drama + | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Entertainment | OSÄKER | Timeout, DNS eller nätverksfel |
 | GEM Film | OSÄKER | Timeout, DNS eller nätverksfel |
-| GEM Fit | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Fit | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Food | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Junior | BLOCKERAD | HTTP 403 (behörighet eller region) |
+| GEM Junior | OSÄKER | Timeout, DNS eller nätverksfel |
 | GEM Kids | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Life | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Mifa | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Mifa + | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Mifa | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Mifa + | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Nature | BLOCKERAD | HTTP 403 (behörighet eller region) |
-| GEM Onyx | OSÄKER | Timeout, DNS eller nätverksfel |
+| GEM Onyx | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Pixel | OSÄKER | Timeout, DNS eller nätverksfel |
 | GEM River | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM River + | OSÄKER | Timeout, DNS eller nätverksfel |
-| GEM Rubix | BLOCKERAD | HTTP 403 (behörighet eller region) |
+| GEM Rubix | OSÄKER | Timeout, DNS eller nätverksfel |
 | GEM Rubix + | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM Series + | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | GEM TV | BLOCKERAD | HTTP 403 (behörighet eller region) |
@@ -92,7 +92,7 @@ Körd (UTC): **2026-12-05T18:02:41+00:00**
 | iFilm Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilam TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 1 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Imam Hussein TV 6 (1080p) | OSÄKER | Oförutsett svar |
+| Imam Hussein TV 6 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran International (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran Jewish TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran Nama | OSÄKER | Timeout, DNS eller nätverksfel |
@@ -101,7 +101,7 @@ Körd (UTC): **2026-12-05T18:02:41+00:00**
 | IraneFarda TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 1 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 2 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| IRIB 3 (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| IRIB 3 (1082p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 451 |
 | IRIB 4 (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB Mostanad (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB Omid (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -141,9 +141,9 @@ Körd (UTC): **2026-12-05T18:02:41+00:00**
 | Ofogh TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Omid e Iran TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | OXIR TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Palestinetv (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: Timeout, DNS eller nätverksfel |
+| Palestinetv (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Pars TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Payam Javan TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Payam Javan TV (720p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Payame Aramesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Payvand TV (Iran) (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | PBC Tapesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -199,10 +199,10 @@ Körd (UTC): **2026-12-05T18:02:41+00:00**
 | Tehran TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tekyemadahi | SAKNAS | HTTP 404 |
 | Tin TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| TM TV (United States) (720p) | OSÄKER | Timeout, DNS eller nätverksfel |
+| TM TV (United States) (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TV ITN | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TVA Nava (720p) | FEL | Servern returnerade inte M3U8 |
-| Varzesh TV (1082p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 451 |
+| Varzesh TV (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Velayat TV (720p) | SAKNAS | HTTP 404 |
 | Velayat TV Network (480p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | VoA TV Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
