@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-06T17:54:43+00:00**
+Körd (UTC): **2026-12-07T22:54:33+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 36 · SPELLISTA_NÅBAR: 1 · SAKNAS: 5 · OSÄKER: 14 · FEL: 3
+**59 adresser** – MEDIA_NÅBAR: 37 · SAKNAS: 4 · OSÄKER: 15 · FEL: 3
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -20,7 +20,7 @@ Körd (UTC): **2026-12-06T17:54:43+00:00**
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EmanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| FarmodaTV (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilke TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Jin TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Komala TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -55,7 +55,7 @@ Körd (UTC): **2026-12-06T17:54:43+00:00**
 | Kurdsat News (reservkälla) | FEL | HTTP 503 |
 | Kurdistan 24 (reservkälla) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Rudaw (reservkälla) | FEL | Servern returnerade inte M3U8 |
-| Speda TV | SAKNAS | HTTP 404 |
+| Speda TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Gali Kurdistan TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kirkuk Satellite TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zarok TV (Sorani) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |

@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-06T17:55:32+00:00**
+Körd (UTC): **2026-12-07T22:55:30+00:00**
 
-**69 adresser** – MEDIA_NÅBAR: 51 · BLOCKERAD: 1 · SAKNAS: 9 · OSÄKER: 7 · FEL: 1
+**69 adresser** – MEDIA_NÅBAR: 50 · SPELLISTA_NÅBAR: 1 · BLOCKERAD: 2 · SAKNAS: 9 · OSÄKER: 6 · FEL: 1
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -12,7 +12,7 @@ Körd (UTC): **2026-12-06T17:55:32+00:00**
 | Afaq TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Iraqia (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Kurdish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Iraqia News (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Iraqia Sport (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -69,7 +69,7 @@ Körd (UTC): **2026-12-06T17:55:32+00:00**
 | Zagros TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al-Hurra Iraq | SAKNAS | HTTP 404 |
 | Al-Hurra | SAKNAS | HTTP 404 |
-| Al-Iraqiya | OSÄKER | Timeout, DNS eller nätverksfel |
+| Al-Iraqiya | BLOCKERAD | HTTP 401 (behörighet eller region) |
 | Al-Rafidain | OSÄKER | Timeout, DNS eller nätverksfel |
 | Al-Rasheed | SAKNAS | HTTP 404 |
 | Al-Sharqiya News | OSÄKER | Timeout, DNS eller nätverksfel |

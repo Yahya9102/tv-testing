@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-06T17:55:19+00:00",
+  "checked_at_utc": "2026-12-07T22:55:14+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -100,8 +100,8 @@
     {
       "name": "Arvan TV",
       "url": "https://arvhls.wns.live/hls/stream.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Atrak TV (576p)",
@@ -286,20 +286,20 @@
     {
       "name": "GEM Drama +",
       "url": "https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Entertainment",
       "url": "https://ca-rt.onetv.app/gementertainment/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Film",
       "url": "https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Fit",
@@ -334,8 +334,8 @@
     {
       "name": "GEM Mifa",
       "url": "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Mifa +",
@@ -352,8 +352,8 @@
     {
       "name": "GEM Onyx",
       "url": "https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Pixel",
@@ -364,8 +364,8 @@
     {
       "name": "GEM River",
       "url": "https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM River +",
@@ -376,8 +376,8 @@
     {
       "name": "GEM Rubix",
       "url": "https://ca-rt.onetv.app/gemrubix/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Rubix +",
@@ -400,8 +400,8 @@
     {
       "name": "GEM TV +",
       "url": "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Gold Star",
@@ -562,8 +562,8 @@
     {
       "name": "IRIB 3 (1082p)",
       "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 451"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "IRIB 4 (576p)",
@@ -814,8 +814,8 @@
     {
       "name": "Payam Javan TV (720p) [Not 24/7]",
       "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Payame Aramesh TV (720p)",
@@ -826,8 +826,8 @@
     {
       "name": "Payvand TV (Iran) (720p) [Not 24/7]",
       "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "PBC Tapesh TV (720p)",
