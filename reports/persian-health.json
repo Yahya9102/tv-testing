@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-07T22:55:14+00:00",
+  "checked_at_utc": "2026-12-08T21:24:43+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -256,20 +256,20 @@
     {
       "name": "GEM 24B",
       "url": "https://ca-rt.onetv.app/gem24b/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Bollywood",
       "url": "https://ca-rt.onetv.app/gembollywood/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Classic",
       "url": "https://ca-rt.onetv.app/gemclassic/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Comedy",
@@ -280,8 +280,8 @@
     {
       "name": "GEM Drama",
       "url": "https://ca-rt.onetv.app/gemdrama/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Drama +",
@@ -298,8 +298,8 @@
     {
       "name": "GEM Film",
       "url": "https://ca-rt.onetv.app/gemfilm/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Fit",
@@ -328,14 +328,14 @@
     {
       "name": "GEM Life",
       "url": "https://ca-rt.onetv.app/gemlife/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Mifa",
       "url": "https://ca-rt.onetv.app/gemmifa/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Mifa +",
@@ -352,8 +352,8 @@
     {
       "name": "GEM Onyx",
       "url": "https://ca-rt.onetv.app/gemonyx/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM Pixel",
@@ -364,8 +364,8 @@
     {
       "name": "GEM River",
       "url": "https://ca-rt.onetv.app/gemriver/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "GEM River +",
@@ -382,8 +382,8 @@
     {
       "name": "GEM Rubix +",
       "url": "https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "GEM Series +",
@@ -400,8 +400,8 @@
     {
       "name": "GEM TV +",
       "url": "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "Gold Star",
@@ -826,8 +826,8 @@
     {
       "name": "Payvand TV (Iran) (720p) [Not 24/7]",
       "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "PBC Tapesh TV (720p)",
@@ -994,8 +994,8 @@
     {
       "name": "RasoulallahTv (1080p)",
       "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Razavi TV (720p)",
@@ -1168,8 +1168,8 @@
     {
       "name": "Varzesh TV (1082p)",
       "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 451"
     },
     {
       "name": "Velayat TV (720p)",
@@ -1252,8 +1252,8 @@
     {
       "name": "WiseHumanTv (1080p)",
       "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     }
   ]
 }
