@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-08T21:24:02+00:00",
+  "checked_at_utc": "2026-12-10T00:07:42+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -70,8 +70,8 @@
     {
       "name": "EmanTv (1080p)",
       "url": "https://avr.host247.net/live/emantv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "FarmodaTV (1080p)",
@@ -136,8 +136,8 @@
     {
       "name": "Mixkurdy (1080p)",
       "url": "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "NRT TV (720p) [Not 24/7]",
@@ -286,8 +286,8 @@
     {
       "name": "Speda TV",
       "url": "https://s1.ettehadlive.com/live/79/chunklist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Gali Kurdistan TV",
