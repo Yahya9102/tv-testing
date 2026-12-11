@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-10T00:08:38+00:00**
+Körd (UTC): **2026-12-11T02:40:31+00:00**
 
-**69 adresser** – MEDIA_NÅBAR: 49 · BLOCKERAD: 2 · SAKNAS: 8 · OSÄKER: 8 · FEL: 2
+**69 adresser** – MEDIA_NÅBAR: 45 · SPELLISTA_NÅBAR: 1 · BLOCKERAD: 2 · SAKNAS: 10 · OSÄKER: 9 · FEL: 2
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -12,7 +12,7 @@ Körd (UTC): **2026-12-10T00:08:38+00:00**
 | Afaq TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Iraqia (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Kurdish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Iraqia News (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Iraqia Sport (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -31,12 +31,12 @@ Körd (UTC): **2026-12-10T00:08:38+00:00**
 | Anwar TV2 (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | AVA Family | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | AVA Media (1080p) | FEL | HTTP 400 |
-| Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Avar TV (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | BeitolAbbas TV Channel (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Dijlah TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| EmanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| EmanTv (1080p) | SAKNAS | HTTP 404 |
+| FarmodaTV (1080p) | SAKNAS | HTTP 404 |
 | I News (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 1 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 2 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
