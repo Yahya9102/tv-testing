@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11T20:59:01+00:00",
+  "updated_utc": "2026-12-12T19:44:35+00:00",
   "groups": {
     "kurdistan": {
       "label": "Kurdiska",
@@ -8,12 +8,12 @@
     },
     "persian": {
       "label": "Persiska",
-      "channels": 209,
+      "channels": 208,
       "sources": 2
     },
     "iraq": {
       "label": "Irakiska",
-      "channels": 69,
+      "channels": 68,
       "sources": 2
     },
     "arabic": {
@@ -33,7 +33,7 @@
     },
     "international": {
       "label": "Internationella",
-      "channels": 2501,
+      "channels": 2503,
       "sources": 2
     }
   },
