@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T02:40:31+00:00",
+  "checked_at_utc": "2026-12-12T02:31:35+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
@@ -22,14 +22,14 @@
     {
       "name": "Afarin TV (720p) [Not 24/7]",
       "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Al Iraqia (1080p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Al Iraqia Kurdish (720p)",
@@ -142,8 +142,8 @@
     {
       "name": "Avar TV (1080p)",
       "url": "https://avr.host247.net/live/AvarTv/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "BeitolAbbas TV Channel (720p)",
@@ -166,20 +166,20 @@
     {
       "name": "EmanTv (1080p)",
       "url": "https://avr.host247.net/live/emantv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "FarmodaTV (1080p)",
       "url": "https://avr.host247.net/live/FarmodaTV/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "I News (1080p)",
       "url": "https://live.i-news.tv/hls/stream.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Imam Hussein TV 1 (1080p)",
@@ -190,8 +190,8 @@
     {
       "name": "Imam Hussein TV 2 (1080p)",
       "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Oförutsett svar"
     },
     {
       "name": "Imam Hussein TV 3 (1080p)",
@@ -208,8 +208,8 @@
     {
       "name": "Imam Hussein TV 5 (720p)",
       "url": "http://live.al-zahratv.com/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Oförutsett svar"
     },
     {
       "name": "Imam Hussein TV 6 (1080p)",
@@ -298,8 +298,8 @@
     {
       "name": "Mixkurdy (1080p)",
       "url": "https://avr.host247.net/live/Mix-kurdy/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "NRT Sport",

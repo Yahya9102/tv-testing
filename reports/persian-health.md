@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-11T02:40:17+00:00**
+Körd (UTC): **2026-12-12T02:31:19+00:00**
 
-**209 adresser** – MEDIA_NÅBAR: 140 · SPELLISTA_NÅBAR: 3 · BLOCKERAD: 31 · SAKNAS: 11 · OSÄKER: 17 · FEL: 7
+**209 adresser** – MEDIA_NÅBAR: 142 · SPELLISTA_NÅBAR: 3 · BLOCKERAD: 31 · SAKNAS: 9 · OSÄKER: 17 · FEL: 7
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -173,7 +173,7 @@ Körd (UTC): **2026-12-11T02:40:17+00:00**
 | Qazvin TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Quran TV (Iran) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Rahe Nejat TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| RasoulallahTv (1080p) | SAKNAS | HTTP 404 |
+| RasoulallahTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Razavi TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | RJTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Roya TV (Iran) (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -216,6 +216,6 @@ Körd (UTC): **2026-12-11T02:40:17+00:00**
 | iFilm English | SAKNAS | HTTP 404 |
 | Press TV (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Press TV French (1080p) | SAKNAS | HTTP 404 |
-| WiseHumanTv (1080p) | SAKNAS | HTTP 404 |
+| WiseHumanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 
 Den här kontrollen körs på GitHubs nätverk, inte på TV:ns nätverk i Sverige.

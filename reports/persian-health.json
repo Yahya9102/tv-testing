@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-11T02:40:17+00:00",
+  "checked_at_utc": "2026-12-12T02:31:19+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -994,8 +994,8 @@
     {
       "name": "RasoulallahTv (1080p)",
       "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Razavi TV (720p)",
@@ -1252,8 +1252,8 @@
     {
       "name": "WiseHumanTv (1080p)",
       "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     }
   ]
 }
