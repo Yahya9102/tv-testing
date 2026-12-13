@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-12T02:31:19+00:00",
+  "checked_at_utc": "2026-12-13T01:12:49+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -500,12 +500,6 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "Imam Hussein TV 1 (1080p)",
-      "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
-    },
-    {
       "name": "Imam Hussein TV 6 (1080p)",
       "url": "http://live.imamhossaintv.com/live/ih6.m3u8",
       "status": "MEDIA_NÅBAR",
@@ -802,8 +796,8 @@
     {
       "name": "Palestinetv (720p)",
       "url": "https://ncdn.telewebion.ir/palestine/live/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "Pars TV",
@@ -814,8 +808,8 @@
     {
       "name": "Payam Javan TV (720p) [Not 24/7]",
       "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Payame Aramesh TV (720p)",
@@ -994,8 +988,8 @@
     {
       "name": "RasoulallahTv (1080p)",
       "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Razavi TV (720p)",
@@ -1252,8 +1246,8 @@
     {
       "name": "WiseHumanTv (1080p)",
       "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     }
   ]
 }
