@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-13T01:12:20+00:00**
+Körd (UTC): **2026-12-14T00:57:32+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 32 · SPELLISTA_NÅBAR: 1 · SAKNAS: 7 · OSÄKER: 15 · FEL: 4
+**59 adresser** – MEDIA_NÅBAR: 33 · SPELLISTA_NÅBAR: 1 · SAKNAS: 6 · OSÄKER: 15 · FEL: 4
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -11,16 +11,16 @@ Körd (UTC): **2026-12-13T01:12:20+00:00**
 | 4Kurd | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia Kurdish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Iraqia Kurdish (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aryen TV (1080p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Atrak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | AVA Media (1080p) | FEL | HTTP 400 |
-| Avar TV (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
+| Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EmanTv (1080p) | SAKNAS | HTTP 404 |
-| FarmodaTV (1080p) | SAKNAS | HTTP 404 |
+| FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilke TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Jin TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Komala TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -30,7 +30,7 @@ Körd (UTC): **2026-12-13T01:12:20+00:00**
 | Kurdsat (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdsat News (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Med Muzik (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Mixkurdy (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Mixkurdy (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | NRT TV (720p) [Not 24/7] | SAKNAS | HTTP 404 |
 | Payam TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Rojava TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -62,7 +62,7 @@ Körd (UTC): **2026-12-13T01:12:20+00:00**
 | Zarok TV (alternativ) | SAKNAS | HTTP 404 |
 | AVA Family | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Welat TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Khak TV | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Khak TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Nubar TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Net TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Newline HD TV | OSÄKER | Timeout, DNS eller nätverksfel |

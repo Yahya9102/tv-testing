@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-13T01:12:49+00:00**
+Körd (UTC): **2026-12-14T00:57:58+00:00**
 
-**208 adresser** – MEDIA_NÅBAR: 138 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 31 · SAKNAS: 12 · OSÄKER: 17 · FEL: 8
+**208 adresser** – MEDIA_NÅBAR: 137 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 31 · SAKNAS: 12 · OSÄKER: 18 · FEL: 8
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -93,7 +93,7 @@ Körd (UTC): **2026-12-13T01:12:49+00:00**
 | Ilam TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 6 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran International (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Iran Jewish TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Iran Jewish TV (720p) | SAKNAS | HTTP 404 |
 | Iran Nama | OSÄKER | Timeout, DNS eller nätverksfel |
 | Iran National Revolution TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran Press | OSÄKER | Timeout, DNS eller nätverksfel |
@@ -142,7 +142,7 @@ Körd (UTC): **2026-12-13T01:12:49+00:00**
 | OXIR TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Palestinetv (720p) | FEL | Servern returnerade inte M3U8 |
 | Pars TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Payam Javan TV (720p) [Not 24/7] | SAKNAS | HTTP 404 |
+| Payam Javan TV (720p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Payame Aramesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Payvand TV (Iran) (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | PBC Tapesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
