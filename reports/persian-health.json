@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-14T00:57:58+00:00",
+  "checked_at_utc": "2026-12-15T06:42:26+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -196,8 +196,8 @@
     {
       "name": "Didgah TV (576p)",
       "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Ekran Movies",
@@ -502,8 +502,8 @@
     {
       "name": "Imam Hussein TV 6 (1080p)",
       "url": "http://live.imamhossaintv.com/live/ih6.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Oförutsett svar"
     },
     {
       "name": "Iran International (1080p)",
@@ -514,8 +514,8 @@
     {
       "name": "Iran Jewish TV (720p)",
       "url": "http://iran620.com:1935/live/IranJewishTv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Iran Nama",
@@ -808,8 +808,8 @@
     {
       "name": "Payam Javan TV (720p) [Not 24/7]",
       "url": "https://uni01rtmp.tulix.tv/kensecure/pjtv.stream/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Payame Aramesh TV (720p)",
@@ -820,8 +820,8 @@
     {
       "name": "Payvand TV (Iran) (720p) [Not 24/7]",
       "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "PBC Tapesh TV (720p)",
@@ -1198,8 +1198,8 @@
     {
       "name": "YourTime TV",
       "url": "https://hls.yourtime.live/hls/stream.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Zagros TV (Iran) (576p)",

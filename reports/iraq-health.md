@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-14T00:58:11+00:00**
+Körd (UTC): **2026-12-15T06:42:41+00:00**
 
-**68 adresser** – MEDIA_NÅBAR: 43 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 2 · SAKNAS: 9 · OSÄKER: 9 · FEL: 1
+**68 adresser** – MEDIA_NÅBAR: 46 · SPELLISTA_NÅBAR: 3 · BLOCKERAD: 2 · SAKNAS: 9 · OSÄKER: 7 · FEL: 1
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -15,7 +15,7 @@ Körd (UTC): **2026-12-14T00:58:11+00:00**
 | Al Iraqia (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Kurdish (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia News (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
-| Al Iraqia Sport (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Al Iraqia Sport (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Janoub TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Al Rasheed TV (1080p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Sharqiya (1080p) | SAKNAS | HTTP 404 |
@@ -55,8 +55,8 @@ Körd (UTC): **2026-12-14T00:58:11+00:00**
 | Marjaeyat TV Arabic (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Marjaeyat TV English (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Marjaeyat TV Persian (240p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| MBC Iraq (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
-| Mixkurdy (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
+| MBC Iraq (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Mixkurdy (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | NRT Sport | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | NRT TV (720p) [Not 24/7] | SAKNAS | HTTP 404 |
 | Payam TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
