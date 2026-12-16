@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-15T06:42:26+00:00",
+  "checked_at_utc": "2026-12-16T04:21:32+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -82,8 +82,8 @@
     {
       "name": "Ara TV (720p)",
       "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "Arax TV",
@@ -196,8 +196,8 @@
     {
       "name": "Didgah TV (576p)",
       "url": "https://media.streambrothers.com:1936/8276/8276/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Ekran Movies",
@@ -412,8 +412,8 @@
     {
       "name": "Golkhane Tv (720p)",
       "url": "https://ncdn.telewebion.ir/golkhane/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "Grand Cinema",
@@ -502,8 +502,8 @@
     {
       "name": "Imam Hussein TV 6 (1080p)",
       "url": "http://live.imamhossaintv.com/live/ih6.m3u8",
-      "status": "OSÄKER",
-      "reason": "Oförutsett svar"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Iran International (1080p)",
@@ -664,8 +664,8 @@
     {
       "name": "LabbaykTV (720p)",
       "url": "https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "LoveWorld Persia (720p)",
@@ -820,8 +820,8 @@
     {
       "name": "Payvand TV (Iran) (720p) [Not 24/7]",
       "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "PBC Tapesh TV (720p)",
@@ -994,8 +994,8 @@
     {
       "name": "Razavi TV (720p)",
       "url": "https://ncdn.telewebion.ir/razavi/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "RJTV (1080p)",
@@ -1168,8 +1168,8 @@
     {
       "name": "Velayat TV (720p)",
       "url": "https://ncdn.telewebion.ir/velayat/live/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Velayat TV Network (480p)",
