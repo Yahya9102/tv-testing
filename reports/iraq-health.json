@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-16T19:29:13+00:00",
+  "checked_at_utc": "2026-12-17T15:51:06+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
@@ -34,14 +34,14 @@
     {
       "name": "Al Iraqia Kurdish (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al Iraqia News (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al Iraqia Sport (720p)",
@@ -82,8 +82,8 @@
     {
       "name": "Al-Jawadain TV (1080p) [Not 24/7]",
       "url": "https://live.aljawadain.org/live/aljawadaintv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Al-Naeem TV",

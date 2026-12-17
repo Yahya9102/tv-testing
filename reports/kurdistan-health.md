@@ -1,6 +1,6 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-16T19:28:21+00:00**
+Körd (UTC): **2026-12-17T15:50:11+00:00**
 
 **59 adresser** – MEDIA_NÅBAR: 35 · SPELLISTA_NÅBAR: 1 · SAKNAS: 5 · OSÄKER: 14 · FEL: 4
 
