@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-17T15:50:49+00:00",
+  "checked_at_utc": "2026-12-18T15:48:11+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -82,8 +82,8 @@
     {
       "name": "Ara TV (720p)",
       "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Arax TV",
@@ -268,8 +268,8 @@
     {
       "name": "Habib TV (720p)",
       "url": "https://ncdn.telewebion.ir/habib/live/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Hamedan TV (1080p)",
@@ -392,22 +392,22 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "IRIB 2 (1080p)",
-      "url": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
+      "name": "IRIB 2 (1082p)",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "IRIB 3 (1082p)",
-      "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_3/index.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "IRIB 4 (576p)",
-      "url": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "IRIB Mostanad (1080p)",
@@ -508,8 +508,8 @@
     {
       "name": "LabbaykTV (720p)",
       "url": "https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "LoveWorld Persia (720p)",
@@ -826,14 +826,14 @@
     {
       "name": "RasoulallahTv (1080p)",
       "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Razavi TV (720p)",
       "url": "https://ncdn.telewebion.ir/razavi/live/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "RJTV (1080p)",
@@ -844,8 +844,8 @@
     {
       "name": "Roya TV (Iran) (720p)",
       "url": "https://ncdn.telewebion.ir/iribu/live/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Sabalan TV (576p)",
@@ -1078,8 +1078,8 @@
     {
       "name": "WiseHumanTv (1080p)",
       "url": "https://avr.host247.net/live/WiseHumanTv/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     }
   ]
 }

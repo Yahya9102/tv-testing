@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-17T15:50:11+00:00**
+Körd (UTC): **2026-12-18T15:47:35+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 35 · SPELLISTA_NÅBAR: 1 · SAKNAS: 5 · OSÄKER: 14 · FEL: 4
+**59 adresser** – MEDIA_NÅBAR: 34 · SPELLISTA_NÅBAR: 1 · SAKNAS: 6 · OSÄKER: 14 · FEL: 4
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -19,7 +19,7 @@ Körd (UTC): **2026-12-17T15:50:11+00:00**
 | Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| EmanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| EmanTv (1080p) | SAKNAS | HTTP 404 |
 | FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilke TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Jin TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
