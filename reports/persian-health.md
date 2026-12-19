@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-18T15:48:11+00:00**
+Körd (UTC): **2026-12-19T15:00:33+00:00**
 
-**180 adresser** – MEDIA_NÅBAR: 136 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 4 · SAKNAS: 11 · OSÄKER: 17 · FEL: 8
+**180 adresser** – MEDIA_NÅBAR: 139 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 4 · SAKNAS: 11 · OSÄKER: 17 · FEL: 7
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -50,7 +50,7 @@ Körd (UTC): **2026-12-18T15:48:11+00:00**
 | FX 2 | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ganj e Hozour TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Gold Star | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Golkhane Tv (720p) | FEL | Servern returnerade inte M3U8 |
+| Golkhane Tv (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Grand Cinema | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Habib TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Hamedan TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -75,7 +75,7 @@ Körd (UTC): **2026-12-18T15:48:11+00:00**
 | IRIB 1 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 2 (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 3 (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| IRIB 4 (576p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| IRIB 4 (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB Mostanad (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB Omid (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB UHD (2160p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -174,7 +174,7 @@ Körd (UTC): **2026-12-18T15:48:11+00:00**
 | TV ITN | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TVA Nava (720p) | FEL | Servern returnerade inte M3U8 |
 | Varzesh TV (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Velayat TV (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Velayat TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Velayat TV Network (480p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | VoA TV Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | West Azerbaijan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |

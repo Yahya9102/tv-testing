@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-18T15:48:11+00:00",
+  "checked_at_utc": "2026-12-19T15:00:33+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -256,8 +256,8 @@
     {
       "name": "Golkhane Tv (720p)",
       "url": "https://ncdn.telewebion.ir/golkhane/live/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Grand Cinema",
@@ -406,8 +406,8 @@
     {
       "name": "IRIB 4 (576p)",
       "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "IRIB Mostanad (1080p)",
@@ -1000,8 +1000,8 @@
     {
       "name": "Velayat TV (720p)",
       "url": "https://ncdn.telewebion.ir/velayat/live/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Velayat TV Network (480p)",
