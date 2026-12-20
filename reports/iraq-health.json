@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T15:00:49+00:00",
+  "checked_at_utc": "2026-12-20T15:16:46+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
@@ -28,8 +28,8 @@
     {
       "name": "Al Iraqia (1080p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Al Iraqia Kurdish (720p)",
@@ -76,8 +76,8 @@
     {
       "name": "Al-Aimma TV (1080p)",
       "url": "https://alaimma.tv/live/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Al-Jawadain TV (1080p) [Not 24/7]",
@@ -106,8 +106,8 @@
     {
       "name": "Alghadeer TV (1080p)",
       "url": "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Alquran (1080p)",
@@ -142,8 +142,8 @@
     {
       "name": "Avar TV (1080p)",
       "url": "https://avr.host247.net/live/AvarTv/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "BeitolAbbas TV Channel (720p)",

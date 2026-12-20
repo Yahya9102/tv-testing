@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-19T15:00:33+00:00",
+  "checked_at_utc": "2026-12-20T15:16:32+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -64,8 +64,8 @@
     {
       "name": "Al-Mahdi TV (1080p)",
       "url": "https://iptv.almahditv.com/almahditv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Alborz TV (1080p)",
@@ -202,8 +202,8 @@
     {
       "name": "Energy (1080p)",
       "url": "https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "EPlanet TV",
@@ -416,8 +416,8 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "IRIB Omid (1080p)",
-      "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
+      "name": "IRIB Omid (1082p)",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_omid/index.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
@@ -622,8 +622,8 @@
     {
       "name": "Omid e Iran TV",
       "url": "https://oitnhls.wns.live/hls/stream.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "OXIR TV",
@@ -664,8 +664,8 @@
     {
       "name": "PBC Tapesh TV (720p)",
       "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Persiana Cinema",
@@ -826,8 +826,8 @@
     {
       "name": "RasoulallahTv (1080p)",
       "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Razavi TV (720p)",
@@ -938,8 +938,8 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "Tamasha (1080p)",
-      "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
+      "name": "Tamasha (1082p)",
+      "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },

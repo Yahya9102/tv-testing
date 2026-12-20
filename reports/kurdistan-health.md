@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-19T14:59:54+00:00**
+Körd (UTC): **2026-12-20T15:16:04+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 35 · SAKNAS: 6 · OSÄKER: 14 · FEL: 4
+**59 adresser** – MEDIA_NÅBAR: 34 · SPELLISTA_NÅBAR: 1 · SAKNAS: 6 · OSÄKER: 13 · FEL: 5
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -11,7 +11,7 @@ Körd (UTC): **2026-12-19T14:59:54+00:00**
 | 4Kurd | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia Kurdish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Iraqia Kurdish (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aryen TV (1080p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Atrak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -42,7 +42,7 @@ Körd (UTC): **2026-12-19T14:59:54+00:00**
 | Waar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | West Azerbaijan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zarok TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Zoom News (720p) | OSÄKER | Timeout, DNS eller nätverksfel |
+| Zoom News (720p) | FEL | HTTP 521 |
 | Zagros TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdmax Sorani | OSÄKER | Timeout, DNS eller nätverksfel |
 | Kurdmax (alternativ) | OSÄKER | Timeout, DNS eller nätverksfel |
