@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T10:12:32+00:00",
+  "updated_utc": "2026-12-21T11:55:26+00:00",
   "groups": {
     "kurdistan": {
       "label": "Kurdiska",
@@ -8,7 +8,7 @@
     },
     "persian": {
       "label": "Persiska",
-      "channels": 180,
+      "channels": 183,
       "sources": 2
     },
     "iraq": {
@@ -18,26 +18,26 @@
     },
     "arabic": {
       "label": "Arabiska",
-      "channels": 461,
+      "channels": 469,
       "sources": 1
     },
     "sweden": {
       "label": "Svenska",
-      "channels": 122,
+      "channels": 131,
       "sources": 1
     },
     "turkey": {
       "label": "Turkiska",
-      "channels": 170,
+      "channels": 172,
       "sources": 1
     },
     "international": {
       "label": "Internationella",
-      "channels": 2535,
+      "channels": 2567,
       "sources": 2
     }
   },
   "warnings": [],
   "source": "IPTV-org and curated public URL candidates; not live-verified",
-  "combined_unique_streams": 3595
+  "combined_unique_streams": 3649
 }
