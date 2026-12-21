@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-20T15:16:32+00:00",
+  "checked_at_utc": "2026-12-21T19:00:30+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -186,6 +186,12 @@
       "url": "https://ronhls.wns.live/hls/stream.m3u8",
       "status": "OSÄKER",
       "reason": "Timeout, DNS eller nätverksfel"
+    },
+    {
+      "name": "Dej TV",
+      "url": "https://rdejhls.wns.live/hls/stream.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Dena TV (576p)",
@@ -453,9 +459,9 @@
     },
     {
       "name": "Kalemeh TV",
-      "url": "https://kalemeh.tv/live/hls/gate.php?p=/live/ngrp:kalemeh_all/playlist.m3u8",
-      "status": "BLOCKERAD",
-      "reason": "HTTP 403 (behörighet eller region)"
+      "url": "https://klmhls.wns.live/hls/stream.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Kanal Jadid",
@@ -622,8 +628,8 @@
     {
       "name": "Omid e Iran TV",
       "url": "https://oitnhls.wns.live/hls/stream.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "OXIR TV",
@@ -664,8 +670,8 @@
     {
       "name": "PBC Tapesh TV (720p)",
       "url": "https://iptv.tapesh.tv/tapesh/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Persiana Cinema",
@@ -896,6 +902,12 @@
       "reason": "Servern returnerade inte M3U8"
     },
     {
+      "name": "Setareh TV",
+      "url": "https://setarehhls.wns.live/hls/stream.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
+    },
+    {
       "name": "Shabakeh 7",
       "url": "https://sh7hls.wns.live/hls/stream.m3u8",
       "status": "MEDIA_NÅBAR",
@@ -940,8 +952,8 @@
     {
       "name": "Tamasha (1082p)",
       "url": "http://edge01.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Tapesh 2",
@@ -994,8 +1006,8 @@
     {
       "name": "Varzesh TV (1082p)",
       "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 451"
     },
     {
       "name": "Velayat TV (720p)",
@@ -1036,6 +1048,12 @@
     {
       "name": "Zagros TV (Iran) (576p)",
       "url": "https://ncdn.telewebion.ir/zagros/live/playlist.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
+    },
+    {
+      "name": "Zed TV",
+      "url": "https://zedhls.wns.live/hls/stream.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
