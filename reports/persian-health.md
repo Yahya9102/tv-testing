@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-21T19:00:30+00:00**
+Körd (UTC): **2026-12-22T16:49:38+00:00**
 
-**183 adresser** – MEDIA_NÅBAR: 144 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 3 · SAKNAS: 9 · OSÄKER: 17 · FEL: 6
+**183 adresser** – MEDIA_NÅBAR: 147 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 3 · SAKNAS: 8 · OSÄKER: 17 · FEL: 6
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -166,7 +166,7 @@ Körd (UTC): **2026-12-21T19:00:30+00:00**
 | SNN TV [Not 24/7] | SAKNAS | HTTP 404 |
 | T2 TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tabarestan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Tamasha (1082p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Tamasha (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tapesh 2 | OSÄKER | Timeout, DNS eller nätverksfel |
 | TBN Nejat TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tehran TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -175,7 +175,7 @@ Körd (UTC): **2026-12-21T19:00:30+00:00**
 | TM TV (United States) (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TV ITN | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TVA Nava (720p) | FEL | Servern returnerade inte M3U8 |
-| Varzesh TV (1082p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 451 |
+| Varzesh TV (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Velayat TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Velayat TV Network (480p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | VoA TV Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -190,6 +190,6 @@ Körd (UTC): **2026-12-21T19:00:30+00:00**
 | iFilm English | SAKNAS | HTTP 404 |
 | Press TV (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Press TV French (1080p) | SAKNAS | HTTP 404 |
-| WiseHumanTv (1080p) | SAKNAS | HTTP 404 |
+| WiseHumanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 
 Den här kontrollen körs på GitHubs nätverk, inte på TV:ns nätverk i Sverige.
