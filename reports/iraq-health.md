@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-22T16:49:54+00:00**
+Körd (UTC): **2026-12-23T16:40:44+00:00**
 
-**68 adresser** – MEDIA_NÅBAR: 45 · SPELLISTA_NÅBAR: 1 · BLOCKERAD: 2 · SAKNAS: 9 · OSÄKER: 9 · FEL: 2
+**68 adresser** – MEDIA_NÅBAR: 41 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 2 · SAKNAS: 9 · OSÄKER: 9 · FEL: 3
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -12,9 +12,9 @@ Körd (UTC): **2026-12-22T16:49:54+00:00**
 | Afaq TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Iraqia (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Kurdish (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
-| Al Iraqia News (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Iraqia News (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Sport (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Janoub TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Al Rasheed TV (1080p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -36,7 +36,7 @@ Körd (UTC): **2026-12-22T16:49:54+00:00**
 | Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Dijlah TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EmanTv (1080p) | SAKNAS | HTTP 404 |
-| FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| FarmodaTV (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | I News (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 2 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 3 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -61,7 +61,7 @@ Körd (UTC): **2026-12-22T16:49:54+00:00**
 | NRT TV (720p) [Not 24/7] | SAKNAS | HTTP 404 |
 | Payam TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Rudaw TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Samarra TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Samarra TV (720p) | FEL | Servern returnerade inte M3U8 |
 | Shams TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | UTV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Waar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
