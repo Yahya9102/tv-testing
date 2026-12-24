@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-23T16:39:16+00:00",
+  "checked_at_utc": "2026-12-24T16:31:58+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -16,8 +16,8 @@
     {
       "name": "Afarin TV (720p) [Not 24/7]",
       "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Al Iraqia Kurdish (720p)",
@@ -40,8 +40,8 @@
     {
       "name": "Atrak TV (576p)",
       "url": "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "AVA Media (1080p)",
@@ -58,8 +58,8 @@
     {
       "name": "Channel8 (720p)",
       "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Cira TV (1080p)",
@@ -196,8 +196,8 @@
     {
       "name": "West Azerbaijan TV (576p)",
       "url": "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Zarok TV (720p)",
@@ -208,8 +208,8 @@
     {
       "name": "Zoom News (720p)",
       "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
-      "status": "FEL",
-      "reason": "HTTP 521"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "Zagros TV (Iraq) (1080p)",
