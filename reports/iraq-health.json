@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T16:32:49+00:00",
+  "checked_at_utc": "2026-12-25T16:37:39+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
@@ -22,8 +22,8 @@
     {
       "name": "Afarin TV (720p) [Not 24/7]",
       "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al Iraqia (1080p)",
@@ -40,14 +40,14 @@
     {
       "name": "Al Iraqia News (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Al Iraqia Sport (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al Janoub TV",
@@ -76,8 +76,8 @@
     {
       "name": "Al-Aimma TV (1080p)",
       "url": "https://alaimma.tv/live/index.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al-Jawadain TV (1080p) [Not 24/7]",
@@ -136,8 +136,8 @@
     {
       "name": "AVA Media (1080p)",
       "url": "http://hlspackager.akamaized.net/live/DB/AVA_TV/HLS/AVA_TV-avc1_2500000=10002,mp4a_128000=20000.m3u8",
-      "status": "FEL",
-      "reason": "HTTP 400"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Avar TV (1080p)",
@@ -160,14 +160,14 @@
     {
       "name": "Dijlah TV (1080p)",
       "url": "https://ghaasiflu.online/Dijlah/index.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "EmanTv (1080p)",
       "url": "https://avr.host247.net/live/emantv/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "FarmodaTV (1080p)",
@@ -322,8 +322,8 @@
     {
       "name": "Samarra TV (720p)",
       "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
-      "status": "FEL",
-      "reason": "Servern returnerade inte M3U8"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Shams TV (Iraq) (1080p)",

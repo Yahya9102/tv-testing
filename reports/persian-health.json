@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-24T16:32:33+00:00",
+  "checked_at_utc": "2026-12-25T16:37:26+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -206,7 +206,7 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "Energy (1080p)",
+      "name": "Energy (Iran) (1080p)",
       "url": "https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
@@ -292,8 +292,8 @@
     {
       "name": "High Vision TV (1080p) [Not 24/7]",
       "url": "https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "HodHod Farsi TV (1080p)",
@@ -664,8 +664,8 @@
     {
       "name": "Payvand TV (Iran) (720p) [Not 24/7]",
       "url": "https://uni6rtmp.tulix.tv/ucur1/Payvand/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "PBC Tapesh TV (720p)",
@@ -848,7 +848,7 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "Roya TV (Iran) (720p)",
+      "name": "Roya TV (720p)",
       "url": "https://ncdn.telewebion.ir/iribu/live/playlist.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
