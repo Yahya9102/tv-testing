@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25T11:36:52+00:00",
+  "updated_utc": "2026-12-26T11:01:51+00:00",
   "groups": {
     "kurdistan": {
       "label": "Kurdiska",
@@ -18,7 +18,7 @@
     },
     "arabic": {
       "label": "Arabiska",
-      "channels": 475,
+      "channels": 476,
       "sources": 1
     },
     "sweden": {
@@ -33,11 +33,11 @@
     },
     "international": {
       "label": "Internationella",
-      "channels": 2562,
+      "channels": 2563,
       "sources": 2
     }
   },
   "warnings": [],
   "source": "IPTV-org and curated public URL candidates; not live-verified",
-  "combined_unique_streams": 3651
+  "combined_unique_streams": 3653
 }
