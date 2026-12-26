@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-25T16:37:26+00:00",
+  "checked_at_utc": "2026-12-26T15:43:28+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -116,7 +116,7 @@
       "reason": "Timeout, DNS eller nätverksfel"
     },
     {
-      "name": "AVA Family",
+      "name": "AVA Family (1080p)",
       "url": "https://familyhls.avatv.live/hls/stream.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
@@ -400,8 +400,8 @@
     {
       "name": "IRIB 2 (1082p)",
       "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "IRIB 3 (1082p)",
@@ -412,8 +412,8 @@
     {
       "name": "IRIB 4 (576p)",
       "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "HTTP 504"
     },
     {
       "name": "IRIB Mostanad (1080p)",
@@ -788,7 +788,7 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "PMC",
+      "name": "PMC (1080p)",
       "url": "https://pmchls.wns.live/hls/stream.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
@@ -1006,8 +1006,8 @@
     {
       "name": "Varzesh TV (1082p)",
       "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 451"
     },
     {
       "name": "Velayat TV (720p)",
@@ -1040,10 +1040,10 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "YourTime TV",
-      "url": "https://hls.yourtime.live/hls/stream.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "name": "YourTime TV (1080p)",
+      "url": "https://live.yourtime.tv/hls/stream.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Zagros TV (Iran) (576p)",
