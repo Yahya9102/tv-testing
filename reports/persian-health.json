@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-26T15:43:28+00:00",
+  "checked_at_utc": "2026-12-27T16:13:32+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -356,6 +356,12 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
+      "name": "IMAMHUSSEINTV1 (1080p)",
+      "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
+    },
+    {
       "name": "Iran International (1080p)",
       "url": "https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8",
       "status": "MEDIA_NÅBAR",
@@ -400,8 +406,8 @@
     {
       "name": "IRIB 2 (1082p)",
       "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_2/index.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "IRIB 3 (1082p)",
@@ -412,8 +418,8 @@
     {
       "name": "IRIB 4 (576p)",
       "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_4/index.m3u8",
-      "status": "FEL",
-      "reason": "HTTP 504"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "IRIB Mostanad (1080p)",
@@ -952,8 +958,8 @@
     {
       "name": "Tamasha (1082p)",
       "url": "http://edge02.cdn.omxx.net/live/ir/ir/unit/irib_tamasha/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Tapesh 2",
