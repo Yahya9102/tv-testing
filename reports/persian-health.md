@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-27T16:13:32+00:00**
+Körd (UTC): **2026-12-28T20:03:54+00:00**
 
-**184 adresser** – MEDIA_NÅBAR: 147 · SPELLISTA_NÅBAR: 4 · BLOCKERAD: 3 · SAKNAS: 8 · OSÄKER: 16 · FEL: 6
+**183 adresser** – MEDIA_NÅBAR: 146 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 3 · SAKNAS: 10 · OSÄKER: 16 · FEL: 6
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -42,7 +42,7 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | Dej TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Dena TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Didgah TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Energy (Iran) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Energy (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EPlanet TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Erfan Halgheh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Eshragh Network (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -67,7 +67,6 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | iFilm Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilam TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 6 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| IMAMHUSSEINTV1 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran International (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran Jewish TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran Nama | OSÄKER | Timeout, DNS eller nätverksfel |
@@ -75,11 +74,11 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | Iran Press | OSÄKER | Timeout, DNS eller nätverksfel |
 | IraneFarda TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 1 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| IRIB 2 (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| IRIB 2 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 3 (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB 4 (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB Mostanad (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| IRIB Omid (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| IRIB Omid (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRIB UHD (2160p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRINN 2 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | IRINN (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -145,9 +144,9 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | Pooya TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Pooya TV Plus (576p) | FEL | Servern returnerade inte M3U8 |
 | Qazvin TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Quran TV (Iran) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Quran TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Rahe Nejat TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| RasoulallahTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| RasoulallahTv (1080p) | SAKNAS | HTTP 404 |
 | Razavi TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | RJTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Roya TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -167,7 +166,7 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | SNN TV [Not 24/7] | SAKNAS | HTTP 404 |
 | T2 TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tabarestan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Tamasha (1082p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Tamasha (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tapesh 2 | OSÄKER | Timeout, DNS eller nätverksfel |
 | TBN Nejat TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Tehran TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -176,7 +175,7 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | TM TV (United States) (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TV ITN | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | TVA Nava (720p) | FEL | Servern returnerade inte M3U8 |
-| Varzesh TV (1082p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 451 |
+| Varzesh TV (1082p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Velayat TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Velayat TV Network (480p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | VoA TV Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -191,6 +190,6 @@ Körd (UTC): **2026-12-27T16:13:32+00:00**
 | iFilm English | SAKNAS | HTTP 404 |
 | Press TV (720p) | BLOCKERAD | HTTP 403 (behörighet eller region) |
 | Press TV French (1080p) | SAKNAS | HTTP 404 |
-| WiseHumanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| WiseHumanTv (1080p) | SAKNAS | HTTP 404 |
 
 Den här kontrollen körs på GitHubs nätverk, inte på TV:ns nätverk i Sverige.
