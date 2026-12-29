@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-28T20:03:54+00:00",
+  "checked_at_utc": "2026-12-29T17:18:21+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -40,8 +40,8 @@
     {
       "name": "AFN TV (720p)",
       "url": "https://bozztv.com/1gbw5/tintv2/tintv2/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Afra Film",
@@ -346,6 +346,12 @@
     {
       "name": "Ilam TV (576p)",
       "url": "https://ncdn.telewebion.ir/ilam/live/playlist.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
+    },
+    {
+      "name": "Imam Hussein TV1 Farsi (1080p)",
+      "url": "http://fa.imamhossaintv.com/live/ih1.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
@@ -1060,6 +1066,12 @@
     {
       "name": "Al Wilayah (720p)",
       "url": "https://nl.livekadeh.com/hls2/alwilayah_tv.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
+    },
+    {
+      "name": "Al Zahra TV Turkish (720p)",
+      "url": "https://live.al-zahratv.com/live/playlist.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },

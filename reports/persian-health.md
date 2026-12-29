@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-28T20:03:54+00:00**
+Körd (UTC): **2026-12-29T17:18:21+00:00**
 
-**183 adresser** – MEDIA_NÅBAR: 146 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 3 · SAKNAS: 10 · OSÄKER: 16 · FEL: 6
+**185 adresser** – MEDIA_NÅBAR: 147 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 3 · SAKNAS: 11 · OSÄKER: 16 · FEL: 6
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -14,7 +14,7 @@ Körd (UTC): **2026-12-28T20:03:54+00:00**
 | 247 Box TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Abadan TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aflak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| AFN TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| AFN TV (720p) | SAKNAS | HTTP 404 |
 | Afra Film | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Afra Series | OSÄKER | Timeout, DNS eller nätverksfel |
 | Aftab TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -66,6 +66,7 @@ Körd (UTC): **2026-12-28T20:03:54+00:00**
 | iFilm 2 | SAKNAS | HTTP 404 |
 | iFilm Persian (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Ilam TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Imam Hussein TV1 Farsi (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Imam Hussein TV 6 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran International (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Iran Jewish TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -185,6 +186,7 @@ Körd (UTC): **2026-12-28T20:03:54+00:00**
 | Zagros TV (Iran) (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zed TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Wilayah (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Al Zahra TV Turkish (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Asil TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | iFilm Arabic | SAKNAS | HTTP 404 |
 | iFilm English | SAKNAS | HTTP 404 |
