@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T17:15:31+00:00",
+  "checked_at_utc": "2027-01-01T17:28:24+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
@@ -28,8 +28,8 @@
     {
       "name": "Al Iraqia (1080p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al Iraqia Kurdish (720p)",
@@ -58,8 +58,8 @@
     {
       "name": "Al Rasheed TV (1080p) [Not 24/7]",
       "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Al Sharqiya (1080p)",
@@ -226,14 +226,14 @@
     {
       "name": "Kurdistan 24 (1080p)",
       "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
-      "name": "Kurdistan TV (720p) [Not 24/7]",
-      "url": "https://5a3ed7a72ed4b.streamlock.net/live/SMIL:myStream.smil/playlist.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "name": "Kurdistan TV (1080p)",
+      "url": "https://5a3ed7a72ed4b.streamlock.net/live/_definst_/myStream/playlist.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Kurdsat (1080p)",
@@ -328,6 +328,12 @@
     {
       "name": "Waar TV (1080p)",
       "url": "https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8",
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
+    },
+    {
+      "name": "Zagros 24 (1080p)",
+      "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_24/HLS/ZAGROS_24.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
     },

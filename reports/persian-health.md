@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-31T17:15:17+00:00**
+Körd (UTC): **2027-01-01T17:28:11+00:00**
 
-**185 adresser** – MEDIA_NÅBAR: 149 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 3 · SAKNAS: 9 · OSÄKER: 16 · FEL: 6
+**185 adresser** – MEDIA_NÅBAR: 150 · SPELLISTA_NÅBAR: 2 · BLOCKERAD: 3 · SAKNAS: 8 · OSÄKER: 16 · FEL: 6
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -120,7 +120,7 @@ Körd (UTC): **2026-12-31T17:15:17+00:00**
 | Payam Javan TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Payame Aramesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Payvand TV (Iran) (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| PBC Tapesh TV (720p) | SAKNAS | HTTP 404 |
+| PBC Tapesh TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Persiana Cinema | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Persiana Comedy | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Persiana Docs | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |

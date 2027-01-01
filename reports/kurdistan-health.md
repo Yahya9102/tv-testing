@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-31T17:14:47+00:00**
+Körd (UTC): **2027-01-01T17:27:41+00:00**
 
-**59 adresser** – MEDIA_NÅBAR: 35 · SPELLISTA_NÅBAR: 2 · SAKNAS: 5 · OSÄKER: 13 · FEL: 4
+**60 adresser** – MEDIA_NÅBAR: 37 · SPELLISTA_NÅBAR: 1 · SAKNAS: 4 · OSÄKER: 13 · FEL: 5
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -15,9 +15,9 @@ Körd (UTC): **2026-12-31T17:14:47+00:00**
 | Amozhgary TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Aryen TV (1080p) [Not 24/7] | OSÄKER | Timeout, DNS eller nätverksfel |
 | Atrak TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| AVA Media (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| AVA Media (1080p) | FEL | HTTP 400 |
 | Avar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Channel8 (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Channel8 (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Cira TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | EmanTv (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | FarmodaTV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -26,7 +26,7 @@ Körd (UTC): **2026-12-31T17:14:47+00:00**
 | Komala TV | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurd Channel | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdistan 24 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Kurdistan TV (720p) [Not 24/7] | SAKNAS | HTTP 404 |
+| Kurdistan TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdsat (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdsat News (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Med Muzik (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -41,6 +41,7 @@ Körd (UTC): **2026-12-31T17:14:47+00:00**
 | TRT Kurdi (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Waar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | West Azerbaijan TV (576p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Zagros 24 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zarok TV (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zoom News (720p) | FEL | HTTP 521 |
 | Zagros TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |

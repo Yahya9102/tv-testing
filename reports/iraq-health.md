@@ -1,8 +1,8 @@
 # Kontroll av IPTV-kanaler
 
-Körd (UTC): **2026-12-31T17:15:31+00:00**
+Körd (UTC): **2027-01-01T17:28:24+00:00**
 
-**66 adresser** – MEDIA_NÅBAR: 41 · SPELLISTA_NÅBAR: 5 · BLOCKERAD: 2 · SAKNAS: 9 · OSÄKER: 7 · FEL: 2
+**67 adresser** – MEDIA_NÅBAR: 44 · SPELLISTA_NÅBAR: 3 · BLOCKERAD: 2 · SAKNAS: 8 · OSÄKER: 8 · FEL: 2
 
 **MEDIA_NÅBAR** betyder att ett M3U8-manifest och en del av ett mediasegment gick att hämta, inte att kanalen garanterat kan spelas i IBO Player. **SPELLISTA_NÅBAR** är en svagare kontroll. BLOCKERAD kan vara geografisk. Status kan ändras när som helst.
 
@@ -12,12 +12,12 @@ Körd (UTC): **2026-12-31T17:15:31+00:00**
 | Afaq TV | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin Baxcha (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
 | Afarin TV (720p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Al Iraqia (1080p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Al Iraqia (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Iraqia Kurdish (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia News (720p) | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
 | Al Iraqia Sport (720p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Janoub TV | SAKNAS | HTTP 404 |
-| Al Rasheed TV (1080p) [Not 24/7] | SPELLISTA_NÅBAR | Manifest OK; segment: HTTP 404 |
+| Al Rasheed TV (1080p) [Not 24/7] | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al Sharqiya (1080p) | SAKNAS | HTTP 404 |
 | Al Sharqiya News (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al-Aimma TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -45,8 +45,8 @@ Körd (UTC): **2026-12-31T17:15:31+00:00**
 | Ishtar TV SD (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Karbala Documentary | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurd Channel | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Kurdistan 24 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
-| Kurdistan TV (720p) [Not 24/7] | SAKNAS | HTTP 404 |
+| Kurdistan 24 (1080p) | OSÄKER | Timeout, DNS eller nätverksfel |
+| Kurdistan TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdsat (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Kurdsat News (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Manu Chat | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
@@ -63,6 +63,7 @@ Körd (UTC): **2026-12-31T17:15:31+00:00**
 | Shams TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | UTV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Waar TV (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
+| Zagros 24 (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Zagros TV (Iraq) (1080p) | MEDIA_NÅBAR | Manifest + del av mediasegment kan hämtas |
 | Al-Hurra Iraq | SAKNAS | HTTP 404 |
 | Al-Hurra | SAKNAS | HTTP 404 |
