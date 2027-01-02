@@ -1,17 +1,11 @@
 {
-  "checked_at_utc": "2027-01-01T17:28:24+00:00",
+  "checked_at_utc": "2027-01-02T16:19:30+00:00",
   "results": [
     {
       "name": "ABNsat (720p)",
       "url": "https://mediaserver.abnvideos.com/streams/abnsat.m3u8",
       "status": "MEDIA_NÅBAR",
       "reason": "Manifest + del av mediasegment kan hämtas"
-    },
-    {
-      "name": "Afaq TV",
-      "url": "https://stream.afaq.iq/live/channel/afaqtv/playlist.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "Afarin Baxcha (1080p)",
@@ -28,8 +22,8 @@
     {
       "name": "Al Iraqia (1080p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 500"
     },
     {
       "name": "Al Iraqia Kurdish (720p)",
@@ -46,8 +40,8 @@
     {
       "name": "Al Iraqia Sport (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 404"
     },
     {
       "name": "Al Janoub TV",
@@ -58,8 +52,8 @@
     {
       "name": "Al Rasheed TV (1080p) [Not 24/7]",
       "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SAKNAS",
+      "reason": "HTTP 404"
     },
     {
       "name": "Al Sharqiya (1080p)",
@@ -166,8 +160,8 @@
     {
       "name": "EmanTv (1080p)",
       "url": "https://avr.host247.net/live/emantv/playlist.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "FarmodaTV (1080p)",
@@ -226,8 +220,8 @@
     {
       "name": "Kurdistan 24 (1080p)",
       "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8",
-      "status": "OSÄKER",
-      "reason": "Timeout, DNS eller nätverksfel"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Kurdistan TV (1080p)",
@@ -284,12 +278,6 @@
       "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
-      "name": "NRT Sport",
-      "url": "https://andam.uk/ytlive/nrtsport/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
-    },
-    {
       "name": "NRT TV (720p) [Not 24/7]",
       "url": "https://media.streambrothers.com:1936/8226/8226/playlist.m3u8",
       "status": "SAKNAS",
@@ -310,8 +298,8 @@
     {
       "name": "Samarra TV (720p)",
       "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "FEL",
+      "reason": "Servern returnerade inte M3U8"
     },
     {
       "name": "Shams TV (Iraq) (1080p)",

@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T17:27:41+00:00",
+  "checked_at_utc": "2027-01-02T16:18:42+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -22,8 +22,8 @@
     {
       "name": "Al Iraqia Kurdish (720p)",
       "url": "https://imn-live.esite-lab.com/hls/iraqia-kurdish.m3u8",
-      "status": "SPELLISTA_NÅBAR",
-      "reason": "Manifest OK; segment: HTTP 404"
+      "status": "MEDIA_NÅBAR",
+      "reason": "Manifest + del av mediasegment kan hämtas"
     },
     {
       "name": "Amozhgary TV",
@@ -214,8 +214,8 @@
     {
       "name": "Zoom News (720p)",
       "url": "https://live.zoomnews.info/live/Zoom_playlist.m3u8",
-      "status": "FEL",
-      "reason": "HTTP 521"
+      "status": "BLOCKERAD",
+      "reason": "HTTP 403 (behörighet eller region)"
     },
     {
       "name": "Zagros TV (Iraq) (1080p)",

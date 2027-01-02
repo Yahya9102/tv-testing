@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2027-01-01T17:28:11+00:00",
+  "checked_at_utc": "2027-01-02T16:19:16+00:00",
   "results": [
     {
       "name": "4Kurd",
@@ -292,8 +292,8 @@
     {
       "name": "High Vision TV (1080p) [Not 24/7]",
       "url": "https://streamer1.connectto.com/HIGHVISION_WEB_1205/index.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "HodHod Farsi TV (1080p)",
@@ -940,8 +940,8 @@
     {
       "name": "SNN TV [Not 24/7]",
       "url": "https://live2.snn.ir/hls/snn2_hd720/index.m3u8",
-      "status": "SAKNAS",
-      "reason": "HTTP 404"
+      "status": "OSÄKER",
+      "reason": "Timeout, DNS eller nätverksfel"
     },
     {
       "name": "T2 TV",
@@ -1012,8 +1012,8 @@
     {
       "name": "Varzesh TV (1082p)",
       "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
-      "status": "MEDIA_NÅBAR",
-      "reason": "Manifest + del av mediasegment kan hämtas"
+      "status": "SPELLISTA_NÅBAR",
+      "reason": "Manifest OK; segment: HTTP 451"
     },
     {
       "name": "Velayat TV (720p)",
